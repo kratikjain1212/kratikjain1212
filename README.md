@@ -95,11 +95,19 @@
 
 <div align="center">
 
-<img src="./assets/proj-railsafe.svg" width="49%" alt="Rail-Safe Pay" /><img src="./assets/proj-leo.svg" width="49%" alt="LEO Satellite Network" /><br />
-<img src="./assets/proj-farm.svg" width="49%" alt="Farm To Home" /><a href="https://github.com/kratikjain1212/Java-Student-Management-System"><img src="./assets/proj-student.svg" width="49%" alt="Java Student Management System" /></a><br />
-<img src="./assets/proj-chatbot.svg" width="49%" alt="Terminal AI Chatbot" />
+<img src="./assets/proj-railsafe.svg" width="49%" alt="RailSafe Pay"/>
+<img src="./assets/proj-leo.svg" width="49%" alt="LEO Satellite Network"/>
+<br/>
 
-[Java Student Management System — source](https://github.com/kratikjain1212/Java-Student-Management-System) · [Live demo](https://java-student-management-system.onrender.com) · [All repositories](https://github.com/kratikjain1212?tab=repositories)
+<img src="./assets/proj-farm.svg" width="49%" alt="Farm To Home"/>
+<img src="./assets/proj-chatbot.svg" width="49%" alt="Terminal AI Chatbot"/>
+<br/>
+
+<a href="https://github.com/kratikjain1212/Java-Student-Management-System"><img src="./assets/proj-student.svg" width="49%" alt="Java Student Management System"/></a>
+
+<br/><br/>
+
+<a href="https://github.com/kratikjain1212?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-%E2%86%92-7c3aed?style=for-the-badge&labelColor=0d1117" alt="Explore All Repositories"/></a>
 
 </div>
 
